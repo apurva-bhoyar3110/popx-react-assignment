@@ -1,0 +1,135 @@
+.mobile-container{
+    width:100%;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f4f4f4;
+    font-family:'Rubik', sans-serif;
+}
+
+.account-card{
+
+    width:375px;
+    height:812px;
+    background:#fff;
+    border:1px solid #ddd;
+    overflow:hidden;
+    font-family:'Rubik', sans-serif;
+}
+
+.account-header{
+
+    height:70px;
+    display:flex;
+    align-items:center;
+    padding:0 20px;
+    border-bottom:1px solid #eee;
+}
+
+.account-header h3{
+    font-family:'Rubik', sans-serif;
+    font-size:18px;
+    font-weight:regular;
+    color:#1D2226;
+}
+
+.profile-section{
+
+    display:flex;
+    padding:25px 20px 15px;
+    align-items:flex-start;
+}
+
+.profile-pic {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-image{
+
+    position:relative;
+    margin-right:18px;
+}
+
+.profile-image img{
+
+    width:75px;
+    height:75px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.camera-icon{
+
+    position:absolute;
+    right:-3px;
+    bottom:2px;
+
+    width:24px;
+    height:24px;
+    background:#6c25ff;
+    color:#fff;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:12px;
+}
+
+.camera-icon img {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.profile-info h4{
+    font-family:'Rubik', sans-serif;
+    margin-top:6px;
+    font-size:15px;
+    font-weight:medium;
+    color:#1D2226;
+}
+
+.profile-info p{
+    font-family:'Rubik', sans-serif;
+    margin-top:5px;
+    color:#1D2226;
+    font-size:14px;
+    font-weight: regular;
+}
+
+.description{
+    font-family:'Rubik', sans-serif;
+    padding:0 20px;
+    color:#1D2226;
+    font-size:14px;
+    line-height:26px;
+    font-weight: regular;
+}
+
+.account-content{
+    background: #00000007;
+    height: calc(100% - 70px);
+}
+
+.dash{
+
+    margin-top:18px;
+    border-bottom:2px dashed #CBCBCB;
+}
+
+.bottom-dash{
+margin-top:71px;
+    border-bottom:2px dashed #CBCBCB;
+}
+
+.empty-space{
+
+    height:420px;
+}

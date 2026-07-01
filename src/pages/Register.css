@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: Arial, sans-serif; */
+}
+
+body {
+    background: #f5f5f5;
+}
+
+.mobile-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.register-card {
+
+    width: 375px;
+    height: 812px;
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 30px 18px;
+    position: relative;
+}
+
+.register-card h1 {
+    font-size: 28px;
+    line-height: 35px;
+    color: #222;
+    margin-bottom: 30px;
+}
+
+.input-box {
+    position: relative;
+    margin-bottom: 24px;
+}
+
+.input-box label {
+    position: absolute;
+    top: -9px;
+    left: 14px;
+    background: #fff;
+    padding: 0 6px;
+    font-size: 13px;
+    color: #7C3AED;
+    font-weight: 600;
+}
+
+.input-box span {
+    color: red;
+}
+
+.input-box input {
+    width: 100%;
+    height: 48px;
+    border: 2px solid #dddddd;
+    border-radius: 8px;
+    padding-left: 14px;
+    outline: none;
+    font-size: 14px;
+}
+
+.input-box input::placeholder {
+    color: #BDBDBD; 
+    font-weight: 600;
+}
+
+.agency {
+    margin-top: 10px;
+}
+
+.agency h4 {
+    font-size: 13px;
+    color: #444;
+    margin-bottom: 12px;
+}
+
+.radio-label span{
+    font-size: 14px;
+    font-family: 'Rubik', sans-serif;
+    font-weight: 500; /* Rubik Medium */
+    color: #1D2226;   /* Figma ke hisaab se change kar sakte ho */
+}
+
+.agency h4 span {
+    color: red;
+}
+
+.radio-group {
+    display: flex;
+    gap: 25px;
+}
+
+.radio-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 17px;
+    font-weight: 600;
+    color: #555;
+}
+
+.radio-label input {
+    accent-color: #6C25FF;
+    width: 20px;
+    height: 20px;
+}
+
+.register-btn {
+    position: absolute;
+    bottom: 34px;
+    left: 18px;
+    width: calc(100% - 36px);
+    height: 48px;
+    border: none;
+    border-radius: 8px;
+    background: #6C25FF;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
